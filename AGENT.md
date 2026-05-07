@@ -12,3 +12,7 @@
 - Creating an object without an index view associated. Unless this is a technical object, user will need to visualize it.
 - Creating a view without a navigationMenuItem associated. This will make the view available on the left sidebar.
 - Creating a front-end component that has a scroll instead of being responsive to its fixed widget height and width, unless it is specifically meant to be used in a canvas tab.
+
+## Data Models
+
+- The data model plan for this project specifically is found in the file `docs/ClaimForge-Data-Models.md`. This file contains the data models that we have designed for the ClaimForge app, including the entities, their attributes, and relationships. It serves as a blueprint for how we will structure our data and is essential for ensuring that our app's backend is well-organized and efficient.
