@@ -70,7 +70,7 @@ export default defineObject({
       name: 'premium',
       type: FieldType.CURRENCY,
       label: 'Premium',
-      icon: 'IconDollarSign',
+      icon: 'IconCurrencyDollar',
     },
     {
       universalIdentifier: POLICY_WIND_HAIL_DEDUCTIBLE_FIELD_UNIVERSAL_IDENTIFIER,

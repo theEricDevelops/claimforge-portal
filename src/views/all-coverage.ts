@@ -13,7 +13,7 @@ export default defineView({
   position: 0,
   fields: [
     {
-      universalIdentifier: 'ba9532a4-2ea7-4d68-97ef-5261fc69a28f',
+      universalIdentifier: 'cb6112de-6673-4d76-b910-ca7f029bbfb3',
       fieldMetadataUniversalIdentifier: COVERAGE_ID_FIELD_UNIVERSAL_IDENTIFIER,
       position: 0,
       isVisible: true,
