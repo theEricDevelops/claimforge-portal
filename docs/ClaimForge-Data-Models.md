@@ -103,13 +103,12 @@
 | Field | Type | Notes |
 |-------|------|-------|
 | `claimNumber` | TEXT, unique | Main display |
-| `name` | TEXT | Descriptive name |
-| `serviceType` | SELECT | `Public Adjusting`, `Estimate`, `Appraisal`, `Umpire`, `Consultation` |
+| `name` | TEXT | Descriptive name - should follow the format `[Last Name or Company Name] \| [Insurance Carrier Name] \| [Claim Number]` |
 | `lossDate` | DATE_TIME | Date of loss |
-| `reportedDate` | DATE_TIME | Date claim was reported |
-| `causeOfLoss` | SELECT | `Fire`, `Water`, `Wind/Hail`, `Theft`, `Liability`, `Auto`, `Other` |
-| `claimStatus` | SELECT | `New`, `Investigating`, `Estimating`, `Negotiating`, `Settled`, `Closed`, `Denied` |
-| `propertyAddress` | ADDRESS | Loss location |
+| `reportedDate` | DATE_TIME | Date claim was reported to insurance carrier |
+| `causeOfLoss` | SELECT | `Fire`, `Water`, `Wind/Hail`, `Theft`, `Vandalism`, `Accidental or Sudden Overflow of Steam/Water`, `Auto`, `Other` |
+| `claimStatus` | SELECT | `New`, `Investigating`, `Estimating`, `Negotiating`, `Settled`, `Closed`, `Rejected` |
+| `propertyAddress` | ADDRESS | Loss location (should match the policy's `propertyAddress`) |
 | `description` | RICH_TEXT_V2 | |
 | `policy` | RELATION → Policies | One policy → many claims; insured inherited via PolicyInsureds |
 
@@ -123,17 +122,19 @@
 | Field | Type | Notes |
 |-------|------|-------|
 | `policyNumber` | TEXT | Main display |
-| `policyType` | SELECT | `Homeowners`, `Commercial Property`, `General Liability`, `Auto`, `Workers Comp`, `Other` |
+| `policyType` | SELECT | `Homeowners`, `Commercial Property`, `Business Owners Policy`, `Other` |
+| `propertyAddress` | ADDRESS | Address of the insured property |
 | `effectiveDate` | DATE_TIME | |
 | `expirationDate` | DATE_TIME | |
 | `premium` | CURRENCY | |
-| `deductible` | CURRENCY | |
-| `policyLimit` | CURRENCY | |
-| `status` | SELECT | `Active`, `Expired`, `Cancelled`, `Lapsed` |
+| `windHailDeductible` | CURRENCY | |
+| `otherPerilsDeductible` | CURRENCY | |
+| `allPerilsDeductible` | CURRENCY | |
 | `carrier` | RELATION → Companies | Insurance carrier |
 | `agentContact` | RELATION → People | Writing agent |
+| `claims` | RELATION → Claims, one-to-many | All claims made under this policy |
 
-**Relations:** `coverages` (one-to-many), `claims` (one-to-many), `insureds` via `PolicyInsureds` junction
+**Relations:** `coverages` (one-to-many), `insureds` via `PolicyInsureds` junction
 
 ---
 
