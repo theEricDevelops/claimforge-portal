@@ -32,3 +32,5 @@ export const tasksAssignedByField = defineField({
     joinColumnName: 'assignedById',
   },
 });
+
+export default tasksPriorityField;

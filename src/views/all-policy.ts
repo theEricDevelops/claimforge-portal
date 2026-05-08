@@ -1,15 +1,20 @@
+import { 
+  POLICY_ID_FIELD_UNIVERSAL_IDENTIFIER, 
+  POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
+  POLICY_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
+} from 'src/constants/universal-identifiers';
 import { defineView } from 'twenty-sdk/define';
 
 export default defineView({
-  universalIdentifier: '05c9d80d-31a9-4589-9733-854f6057d899',
+  universalIdentifier: POLICY_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
   name: 'all-policy',
-  objectUniversalIdentifier: 'fee66fdc-7c77-4318-a0ba-be08109677c3',
+  objectUniversalIdentifier: POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
   icon: 'IconList',
   position: 0,
   fields: [
   {
     universalIdentifier: '0adc66a5-aaad-4c69-834d-a5c6731aef5b',
-    fieldMetadataUniversalIdentifier: 'b110195c-2d80-4d5c-a29c-415e1a489dc6',
+    fieldMetadataUniversalIdentifier: POLICY_ID_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,
     size: 200,

@@ -98,7 +98,7 @@
 
 ---
 
-### Claims
+### Claim
 
 | Field | Type | Notes |
 |-------|------|-------|
@@ -117,7 +117,7 @@
 
 ---
 
-### Policies
+### Policy
 
 | Field | Type | Notes |
 |-------|------|-------|
@@ -133,25 +133,27 @@
 | `carrier` | RELATION → Companies | Insurance carrier |
 | `agentContact` | RELATION → People | Writing agent |
 | `claims` | RELATION → Claims, one-to-many | All claims made under this policy |
-
-**Relations:** `coverages` (one-to-many), `insureds` via `PolicyInsureds` junction
+| `coverages` | RELATION → Coverages, one-to-many | All coverages included in this policy |
+| `insureds` | RELATION → People/Companies, many-to-many via `PolicyInsureds` | All insured parties on the policy |
 
 ---
 
-### Coverages
+### Coverage
 
 | Field | Type | Notes |
 |-------|------|-------|
 | `name` | TEXT | Main display |
 | `coverageType` | SELECT | `Property`, `Liability`, `ALE`, `Business Interruption`, `Other` |
-| `limit` | CURRENCY | |
-| `deductible` | CURRENCY | |
+| `dollarLimit` | CURRENCY | |
+| `timeLimit` | NUMBER | In months |
+| `asIncurred` | BOOLEAN | |
 | `description` | TEXT | |
-| `policy` | RELATION → Policies, many-to-one | |
+| `policy` | RELATION → Policy, many-to-one | |
+| `claim` | RELATION → Claim many-to-one | |
 
 ---
 
-### Estimates
+### Estimate
 
 | Field | Type | Notes |
 |-------|------|-------|

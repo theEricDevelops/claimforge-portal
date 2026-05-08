@@ -1,4 +1,4 @@
-import { defineObject, FieldType, STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS, RelationType, OnDeleteAction} from 'twenty-sdk/define';
+import { defineObject, FieldType } from 'twenty-sdk/define';
 import {
   POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
   POLICY_ID_FIELD_UNIVERSAL_IDENTIFIER,
@@ -10,13 +10,6 @@ import {
   POLICY_WIND_HAIL_DEDUCTIBLE_FIELD_UNIVERSAL_IDENTIFIER,
   POLICY_OTHER_PERILS_DEDUCTIBLE_FIELD_UNIVERSAL_IDENTIFIER,
   POLICY_ALL_PERILS_DEDUCTIBLE_FIELD_UNIVERSAL_IDENTIFIER,
-  POLICY_CLAIMS_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-  CLAIM_OBJECT_UNIVERSAL_IDENTIFIER,
-  CLAIMS_POLICY_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-  POLICIES_CARRIER_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-  POLICIES_AGENT_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-  AGENT_POLICIES_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-  CARRIER_POLICIES_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants/universal-identifiers';
 
 export default defineObject({
@@ -100,45 +93,5 @@ export default defineObject({
       label: 'All Perils Deductible',
       icon: 'IconAlertTriangle',
     },
-    {
-      universalIdentifier: POLICY_CLAIMS_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-      name: 'claimIds',
-      type: FieldType.RELATION,
-      label: 'Claims',
-      icon: 'IconList',
-      relationTargetObjectMetadataUniversalIdentifier: CLAIM_OBJECT_UNIVERSAL_IDENTIFIER,
-      relationTargetFieldMetadataUniversalIdentifier: CLAIMS_POLICY_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-        universalSettings: {
-          relationType: RelationType.ONE_TO_MANY,
-        },
-    },
-    {
-      universalIdentifier: POLICIES_CARRIER_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-      name: 'carrier',
-      type: FieldType.RELATION,
-      label: 'Carrier',
-      icon: 'IconBuilding',
-      relationTargetObjectMetadataUniversalIdentifier: STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS.company.universalIdentifier,
-      relationTargetFieldMetadataUniversalIdentifier: CARRIER_POLICIES_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-      universalSettings: {
-        relationType: RelationType.MANY_TO_ONE,
-        onDelete: OnDeleteAction.SET_NULL,
-        joinColumnName: 'carrierId',
-      },
-    },
-    {
-      universalIdentifier: POLICIES_AGENT_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-      name: 'agent',
-      type: FieldType.RELATION,
-      label: 'Agent',
-      icon: 'IconUser',
-      relationTargetObjectMetadataUniversalIdentifier: STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS.person.universalIdentifier,
-      relationTargetFieldMetadataUniversalIdentifier: AGENT_POLICIES_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-      universalSettings: {
-        relationType: RelationType.MANY_TO_ONE,
-        onDelete: OnDeleteAction.SET_NULL,
-        joinColumnName: 'agentId',
-      },
-    },
-  ],
+    ],
 });

@@ -1,4 +1,4 @@
-import { defineObject, FieldType, RelationType, OnDeleteAction, STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS} from 'twenty-sdk/define';
+import { defineObject, FieldType } from 'twenty-sdk/define';
 import {
   CLAIM_OBJECT_UNIVERSAL_IDENTIFIER,
   CLAIM_NAME_FIELD_UNIVERSAL_IDENTIFIER,
@@ -8,12 +8,7 @@ import {
   CLAIM_DATE_OF_LOSS_FIELD_UNIVERSAL_IDENTIFIER,
   CLAIM_REPORTED_DATE_FIELD_UNIVERSAL_IDENTIFIER,
   CLAIM_PERIL_FIELD_UNIVERSAL_IDENTIFIER,
-  CLAIMS_POLICY_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
   CLAIM_SUMMARY_FIELD_UNIVERSAL_IDENTIFIER,
-  POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
-  POLICY_CLAIMS_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-  CLAIM_MESSAGES_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-  MESSAGES_CLAIM_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants/universal-identifiers';
 
 export default defineObject({
@@ -103,40 +98,12 @@ export default defineObject({
           ],
     },
     {
-      universalIdentifier: CLAIMS_POLICY_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-      name: 'policy',
-      label: 'Policy',
-      type: FieldType.RELATION,
-      description: 'The policy covering this claim.',
-      icon: 'IconShieldCheck',
-      relationTargetObjectMetadataUniversalIdentifier: POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
-      relationTargetFieldMetadataUniversalIdentifier: POLICY_CLAIMS_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-      universalSettings: {
-        relationType: RelationType.MANY_TO_ONE,
-        onDelete: OnDeleteAction.SET_NULL,
-        joinColumnName: 'policyId',
-      },
-    },
-    {
       universalIdentifier: CLAIM_SUMMARY_FIELD_UNIVERSAL_IDENTIFIER,
       name: 'claimSummary',
       label: 'Claim Summary',
       type: FieldType.RICH_TEXT,
       description: 'Give a brief summary of the claim.',
       icon: 'IconFileText',
-    },
-    {
-      universalIdentifier: CLAIM_MESSAGES_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-      name: 'messages',
-      label: 'Messages',
-      type: FieldType.RELATION,
-      description: 'Messages related to this claim.',
-      icon: 'IconMessageCircle',
-      relationTargetObjectMetadataUniversalIdentifier: STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS.message.universalIdentifier,
-      relationTargetFieldMetadataUniversalIdentifier: MESSAGES_CLAIM_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
-      universalSettings: {
-        relationType: RelationType.ONE_TO_MANY,
-      },
     }
   ],
 });
