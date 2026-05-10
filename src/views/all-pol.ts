@@ -1,4 +1,5 @@
 import { defineView } from 'twenty-sdk/define';
+import { POL_NAME_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineView({
   universalIdentifier: 'ba71e44f-6892-4601-8593-20617b2265a2',
@@ -9,7 +10,7 @@ export default defineView({
   fields: [
   {
     universalIdentifier: 'eebfdedb-f776-4e5d-afb9-b9b7dd52f1c7',
-    fieldMetadataUniversalIdentifier: '60831f6a-c299-4ef7-8810-ae203383fbe4',
+    fieldMetadataUniversalIdentifier: POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,
     size: 200,

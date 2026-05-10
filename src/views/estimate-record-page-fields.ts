@@ -3,10 +3,7 @@ import {
   ViewType,
   generateDefaultFieldUniversalIdentifier,
 } from 'twenty-sdk/define';
-import {
-  ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
-  ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
-} from 'src/constants/universal-identifiers';
+import { ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER, ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineView({
   universalIdentifier: '64705572-190e-4385-9a28-8f500717c8d1',

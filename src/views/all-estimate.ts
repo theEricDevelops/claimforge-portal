@@ -1,5 +1,5 @@
 import { defineView } from 'twenty-sdk/define';
-import { ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER, ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants/universal-identifiers';
+import { ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER, ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineView({
   universalIdentifier: 'd9b383ea-8c4e-4d68-a592-67de1a45b685',

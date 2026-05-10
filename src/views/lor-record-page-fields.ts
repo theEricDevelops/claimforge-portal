@@ -1,19 +1,21 @@
 import {
   defineView,
+  ViewType,
   generateDefaultFieldUniversalIdentifier,
 } from 'twenty-sdk/define';
+import { LOR_NAME_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineView({
   universalIdentifier: 'f89c35b2-3575-4573-8db9-f016ed1b9b7a',
   name: 'lor-record-page-fields',
   objectUniversalIdentifier: 'ff25824b-f665-4bfd-8d29-1f24f632da72',
-  type: 'FIELDS_WIDGET',
+  type: ViewType.FIELDS_WIDGET,
   icon: 'IconList',
   position: 0,
   fields: [
   {
     universalIdentifier: '7abfbe46-2773-4e7a-a2fa-44ee07be7740',
-    fieldMetadataUniversalIdentifier: '7f6fc6da-2fb0-4854-bb60-c60e9de1e498',
+    fieldMetadataUniversalIdentifier: LOR_NAME_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,
     size: 200,

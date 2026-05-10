@@ -1,8 +1,4 @@
-import { 
-  COVERAGE_ID_FIELD_UNIVERSAL_IDENTIFIER,
-  COVERAGE_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
-  COVERAGE_OBJECT_UNIVERSAL_IDENTIFIER 
-} from 'src/constants/universal-identifiers';
+import { COVERAGE_OBJECT_UNIVERSAL_IDENTIFIER, COVERAGE_INDEX_VIEW_UNIVERSAL_IDENTIFIER, COVERAGE_ID_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants';
 import { defineView } from 'twenty-sdk/define';
 
 export default defineView({

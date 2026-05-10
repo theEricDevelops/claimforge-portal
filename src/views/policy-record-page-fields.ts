@@ -1,4 +1,4 @@
-import { POLICY_PROPERTY_ADDRESS_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants/universal-identifiers';
+import { POLICY_PROPERTY_ADDRESS_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants';
 import {
   defineView,
   generateDefaultFieldUniversalIdentifier,

@@ -1,9 +1,7 @@
 import { defineObject, FieldType } from 'twenty-sdk/define';
-import {
-  ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
-  ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
+import { ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER, ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
   ESTIMATE_ASSIGNED_DATE_FIELD_UNIVERSAL_IDENTIFIER,
-  ESTIAMTE_IN_PROGRESS_DATE_FIELD_UNIVERSAL_IDENTIFIER,
+  ESTIMATE_IN_PROGRESS_DATE_FIELD_UNIVERSAL_IDENTIFIER,
   ESTIMATE_COMPLETED_DATE_FIELD_UNIVERSAL_IDENTIFIER,
   ESTIMATE_TOTAL_AMOUNT_FIELD_UNIVERSAL_IDENTIFIER,
   ESTIMATE_ACV_FIELD_UNIVERSAL_IDENTIFIER,
@@ -11,7 +9,7 @@ import {
   ESTIMATE_CARRIER_ESTIMATE_FIELD_UNIVERSAL_IDENTIFIER,
   ESTIMATE_STATUS_FIELD_UNIVERSAL_IDENTIFIER,
   ESTIMATE_NOTES_FIELD_UNIVERSAL_IDENTIFIER,
-} from 'src/constants/universal-identifiers';
+} from 'src/constants';
 
 export default defineObject({
   universalIdentifier: ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
@@ -25,7 +23,7 @@ export default defineObject({
     {
       universalIdentifier: ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
       type: FieldType.TEXT,
-      name: 'estimateNumber',
+      name: 'name',
       label: 'Estimate Number',
       description: 'Main display number for the estimate',
       icon: 'IconNumber',
@@ -39,7 +37,7 @@ export default defineObject({
       icon: 'IconCalendar',
     },
     {
-      universalIdentifier: ESTIAMTE_IN_PROGRESS_DATE_FIELD_UNIVERSAL_IDENTIFIER,
+      universalIdentifier: ESTIMATE_IN_PROGRESS_DATE_FIELD_UNIVERSAL_IDENTIFIER,
       type: FieldType.DATE_TIME,
       name: 'inProgressDate',
       label: 'In Progress Date',
@@ -85,6 +83,7 @@ export default defineObject({
       label: 'Carrier Estimate',
       description: 'Whether this estimate is provided by the carrier',
       icon: 'IconCheck',
+      defaultValue: false,
     },
     {
       universalIdentifier: ESTIMATE_STATUS_FIELD_UNIVERSAL_IDENTIFIER,

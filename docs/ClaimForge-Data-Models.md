@@ -15,6 +15,7 @@
 | `company` | RELATION → Companies *(existing)* | |
 | `contactType` | SELECT | `Individual`, `Business Contact` |
 | `licenseNumber` | TEXT | For contractors/estimators/attorneys |
+| `roles` | MULTI_SELECT | `Public Adjuster`, `Carrier Adjuster`, `Carrier Supervisor`, `Estimator`, `Mortgage Contact`, `Contractor`, `Appraiser - Insured`, `Appraiser - Carrier`, `Umpire`, etc. |
 
 **Morph relations:** `NoteTarget`, `TaskTarget`, `Attachment`, `TimelineActivity` *(all built-in)*
 
@@ -135,6 +136,22 @@
 | `claims` | RELATION → Claims, one-to-many | All claims made under this policy |
 | `coverages` | RELATION → Coverages, one-to-many | All coverages included in this policy |
 | `insureds` | RELATION → People/Companies, many-to-many via `PolicyInsureds` | All insured parties on the policy |
+
+---
+
+### Property
+
+| Field | Type | Notes |
+| ------- | ------ | ------- |
+| `name` | TEXT | label of `PropertyID` |
+| `type` | SELECT | `Residential`, `Commercial`, `Multi-family`, etc. - DEFAULT `Residential` |
+| `propertyAddress` | ADDRESS | Default country of `United States` |
+| `yearBuilt` | NUMBER | Limit 4 digits |
+| `squareFeet` | NUMBER | Limit 7 digits |
+| `roofReplaced` | NUMBER | Limit 4 digits |
+| `roofType` | TEXT | |
+| `constructionType` | TEXT | |
+| `policy` | RELATION → Policy, many-to-one | |
 
 ---
 

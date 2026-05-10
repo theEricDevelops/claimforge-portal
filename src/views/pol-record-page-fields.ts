@@ -1,19 +1,21 @@
 import {
   defineView,
+  ViewType,
   generateDefaultFieldUniversalIdentifier,
 } from 'twenty-sdk/define';
+import { POL_NAME_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineView({
   universalIdentifier: '1143d2e6-3248-4d9e-8cc5-c40c2eb4abe6',
   name: 'pol-record-page-fields',
   objectUniversalIdentifier: '9e3a6e19-0c8c-4fc7-b8ed-c42acaa68498',
-  type: 'FIELDS_WIDGET',
+  type: ViewType.FIELDS_WIDGET,
   icon: 'IconList',
   position: 0,
   fields: [
   {
     universalIdentifier: 'b3edec71-bacd-46da-a665-c3020b1566ff',
-    fieldMetadataUniversalIdentifier: '60831f6a-c299-4ef7-8810-ae203383fbe4',
+    fieldMetadataUniversalIdentifier: POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,
     size: 200,

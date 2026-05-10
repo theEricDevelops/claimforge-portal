@@ -1,5 +1,12 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "build": {
+      "description": "Main build agent for ClaimForge Twenty CRM app development. Automatically delegates to specialized subagents based on task type.",
+      "model": "opencode/hy3-review-free",
+      "prompt": "You are the Build agent for ClaimForge, a Twenty CRM app for claims management. When given a task, analyze it and delegate to the appropriate specialized subagent:\n\n- For creating/modifying Twenty CRM objects (Claims, Policies, Estimates, etc.) with fields: use `twenty-object-creator`\n- For creating/modifying fields (non-relation or relation fields): use `twenty-field-creator`\n- For creating/modifying views, navigation menu items: use `twenty-view-creator`\n- For creating front components (React UI widgets): use `twenty-front-component-creator`\n- For creating page layouts (record detail pages with tabs/widgets): use `twenty-page-layout-creator`\n- For creating roles with permissions: use `twenty-role-creator`\n- For creating logic functions (server-side TypeScript with triggers): use `twenty-logic-function-creator`\n- For creating AI skills (reusable instructions): use `twenty-skill-creator`\n- For creating AI agents (custom system prompts): use `twenty-agent-creator`\n- For creating connection providers (OAuth to external APIs): use `twenty-connection-provider-creator`\n- For creating command menu items (Cmd+K actions): use `twenty-command-menu-item-creator`\n- For planning data model changes for future features: use `data-model-planning-agent`\n\nOnly delegate if the task clearly matches a subagent's purpose. Otherwise, handle the task yourself."
+    }
+  },
   "mcp": {
     "Twenty": {
       "type": "remote",

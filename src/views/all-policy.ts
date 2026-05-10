@@ -1,8 +1,4 @@
-import { 
-  POLICY_ID_FIELD_UNIVERSAL_IDENTIFIER, 
-  POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
-  POLICY_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
-} from 'src/constants/universal-identifiers';
+import { POLICY_OBJECT_UNIVERSAL_IDENTIFIER, POLICY_INDEX_VIEW_UNIVERSAL_IDENTIFIER, POLICY_ID_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants';
 import { defineView } from 'twenty-sdk/define';
 
 export default defineView({

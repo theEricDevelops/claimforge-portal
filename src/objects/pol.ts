@@ -1,24 +1,77 @@
 import { defineObject, FieldType } from 'twenty-sdk/define';
-
-export const NAME_FIELD_UNIVERSAL_IDENTIFIER =
-  '60831f6a-c299-4ef7-8810-ae203383fbe4';
+import { POL_OBJECT_UNIVERSAL_IDENTIFIER,
+  POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_SUBMITTED_DATE_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_AMOUNT_CLAIMED_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_STATUS_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_VERSION_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_NOTES_FIELD_UNIVERSAL_IDENTIFIER,
+} from 'src/constants';
 
 export default defineObject({
-  universalIdentifier: '9e3a6e19-0c8c-4fc7-b8ed-c42acaa68498',
+  universalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
   nameSingular: 'pol',
   namePlural: 'pols',
   labelSingular: 'POL',
   labelPlural: 'POLs',
-  icon: 'IconBox',
-  labelIdentifierFieldMetadataUniversalIdentifier: NAME_FIELD_UNIVERSAL_IDENTIFIER,
+  icon: 'IconFileText',
+  labelIdentifierFieldMetadataUniversalIdentifier: POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
   fields: [
     {
-      universalIdentifier: NAME_FIELD_UNIVERSAL_IDENTIFIER,
+      universalIdentifier: POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
       type: FieldType.TEXT,
       name: 'name',
-      label: 'Name',
-      description: 'Name of the pol',
+      label: 'POL ID',
+      description: 'Internal identifier for the POL',
       icon: 'IconAbc',
+    },
+    {
+      universalIdentifier: POL_SUBMITTED_DATE_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.DATE_TIME,
+      name: 'submittedDate',
+      label: 'Submitted Date',
+      description: 'Date the POL was submitted (nullable)',
+      icon: 'IconCalendar',
+      isNullable: true,
+    },
+    {
+      universalIdentifier: POL_AMOUNT_CLAIMED_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.CURRENCY,
+      name: 'amountClaimed',
+      label: 'Amount Claimed',
+      description: 'Amount claimed in the POL',
+      icon: 'IconCurrencyDollar',
+    },
+    {
+      universalIdentifier: POL_STATUS_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.SELECT,
+      name: 'status',
+      label: 'Status',
+      description: 'Current status of the POL',
+      icon: 'IconStatus',
+      defaultValue: `'DRAFT'`,
+      options: [
+        { value: 'DRAFT', label: 'Draft', position: 0, color: 'blue' },
+        { value: 'APPROVED', label: 'Approved', position: 1, color: 'green' },
+        { value: 'RECEIVED', label: 'Received', position: 2, color: 'purple' },
+        { value: 'SUBMITTED', label: 'Submitted', position: 3, color: 'orange' },
+      ],
+    },
+    {
+      universalIdentifier: POL_VERSION_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.NUMBER,
+      name: 'version',
+      label: 'Version',
+      description: 'Incrementing version number',
+      icon: 'IconHash',
+    },
+    {
+      universalIdentifier: POL_NOTES_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.RICH_TEXT,
+      name: 'notes',
+      label: 'Notes',
+      description: 'Additional notes about the POL',
+      icon: 'IconNotes',
     },
   ],
 });

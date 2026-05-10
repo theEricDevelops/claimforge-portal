@@ -29,7 +29,7 @@
     },
     "types": ["node"]
   },
-  "include": ["src/**/*"],
+  "include": ["src/**/*", ".opencode/templates/_template.function.ts"],
   "exclude": [
     "node_modules",
     "dist",

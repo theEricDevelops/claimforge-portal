@@ -8,7 +8,8 @@ import {
     COVERAGE_TIME_LIMIT_FIELD_UNIVERSAL_IDENTIFIER,
     COVERAGE_AS_INCURRED_FIELD_UNIVERSAL_IDENTIFIER,
     COVERAGE_DESCRIPTION_FIELD_UNIVERSAL_IDENTIFIER,
-} from "../constants/universal-identifiers"
+} from "src/constants"
+import { randomUUID } from "crypto"
 
 export default defineObject({
     universalIdentifier: COVERAGE_OBJECT_UNIVERSAL_IDENTIFIER,
@@ -21,10 +22,11 @@ export default defineObject({
     fields: [
         {
             universalIdentifier: COVERAGE_ID_FIELD_UNIVERSAL_IDENTIFIER,
-            name: "coverageId",
+            name: "name",
             label: "Coverage ID",
             type: FieldType.TEXT,
             isNullable: false,
+            defaultValue: randomUUID()
         },
         {
             universalIdentifier: COVERAGE_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
