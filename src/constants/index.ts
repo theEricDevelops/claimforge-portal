@@ -8,8 +8,10 @@ export * from './view-navigation-universal-identifiers';
 export * from './views';
 
 export * from './claim/claim-field.identifiers';
-export * from './claim/claim-junction.identifiers';
 export * from './claim/claim-relation.identifiers';
+
+export * from './claim-contact/claim-contact.field-identifiers'
+export * from './claim-contact/claim-contact.relation-identifiers'
 
 export * from './company/company-field.identifiers';
 export * from './company/company-relation.identifiers';
@@ -42,11 +44,8 @@ export * from './policy/policy-relation.identifiers';
 export * from './property/property-field.identifiers';
 export * from './property/property-relation.identifiers';
 
-export * from './policyparty/policyparty-field.identifiers';
-export * from './policyparty/policyparty-relation.identifiers';
-
-export * from './policyparty/policyparty-field.identifiers';
-export * from './policyparty/policyparty-relation.identifiers';
+export * from './policy-party/policyparty-field.identifiers';
+export * from './policy-party/policyparty-relation.identifiers';
 
 export * from './task/task-field.identifiers';
 

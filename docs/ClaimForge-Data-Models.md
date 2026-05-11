@@ -238,7 +238,7 @@
 
 ---
 
-### PolicyParties
+### PolicyParty
 
 | Field | Type | Notes |
 |-------|------|-------|
@@ -249,7 +249,7 @@
 
 ---
 
-### ClaimContacts
+### ClaimContact
 
 | Field | Type | Notes |
 |-------|------|-------|
@@ -257,17 +257,6 @@
 | `person` | RELATION → People | |
 | `role` | SELECT | `Primary Contact`, `Contact`, `Contractor`, `Attorney`, `Adjuster`, `Estimator`, `Appraiser`, `Umpire`, `Other` |
 | `notes` | RICH_TEXT | |
-
----
-
-### ClaimMortgageCompanies
-
-| Field | Type | Notes |
-|-------|------|-------|
-| `claim` | RELATION → Claims | |
-| `company` | RELATION → Companies | Must be a Mortgage Company type |
-| `contactPerson` | RELATION → People | Specific contact at the mortgage company |
-| `notes` | TEXT | |
 
 ---
 

@@ -18,7 +18,7 @@ export default defineObject({
       universalIdentifier: POLICY_PARTY_NAME_FIELD_UNIVERSAL_IDENTIFIER,
       type: FieldType.TEXT,
       name: 'name',
-      label: 'PolicyPartyID',
+      label: 'Policy Party ID',
       description: 'Internal Policy Identifier',
       icon: 'IconAbc',
     },

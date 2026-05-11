@@ -12,6 +12,11 @@
       "type": "remote",
       "url": "http://localhost:2020/mcp",
       "oauth": {}
+    },
+    "Twenty Dev Server": {
+      "type": "remote",
+      "url": "http://3.235.101.181:2020/mcp",
+      "oauth": {}
     }
   }
 }
