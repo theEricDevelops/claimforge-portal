@@ -109,7 +109,6 @@
 | `reportedDate` | DATE_TIME | Date claim was reported to insurance carrier |
 | `causeOfLoss` | SELECT | `Fire`, `Water`, `Wind/Hail`, `Theft`, `Vandalism`, `Accidental or Sudden Overflow of Steam/Water`, `Auto`, `Other` |
 | `claimStatus` | SELECT | `New`, `Investigating`, `Estimating`, `Negotiating`, `Settled`, `Closed`, `Rejected` |
-| `propertyAddress` | ADDRESS | Loss location (should match the policy's `propertyAddress`) |
 | `description` | RICH_TEXT_V2 | |
 | `policy` | RELATION → Policies | One policy → many claims; insured inherited via PolicyInsureds |
 

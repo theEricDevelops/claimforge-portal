@@ -48,6 +48,8 @@ export * from './policyparty/policyparty-relation.identifiers';
 export * from './policyparty/policyparty-field.identifiers';
 export * from './policyparty/policyparty-relation.identifiers';
 
+export * from './propertyclaim/propertyclaim-field.identifiers';
+
 export * from './task/task-field.identifiers';
 
 export * from './page-layouts/claim.record';

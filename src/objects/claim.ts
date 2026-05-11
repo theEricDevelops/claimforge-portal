@@ -3,7 +3,6 @@ import {
   CLAIM_OBJECT_UNIVERSAL_IDENTIFIER,
   CLAIM_NAME_FIELD_UNIVERSAL_IDENTIFIER,
   CLAIM_STATUS_FIELD_UNIVERSAL_IDENTIFIER,
-  CLAIM_PROPERTY_ADDRESS_FIELD_UNIVERSAL_IDENTIFIER,
   CLAIM_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
   CLAIM_DATE_OF_LOSS_FIELD_UNIVERSAL_IDENTIFIER,
   CLAIM_PERIL_FIELD_UNIVERSAL_IDENTIFIER,
@@ -45,15 +44,6 @@ export default defineObject({
           { value: "CLOSED", label: 'Closed', position: 5, color: 'gray' },
           { value: "REJECTED", label: 'Rejected', position: 6, color: 'red' },
         ],
-    },
-    {
-      universalIdentifier: CLAIM_PROPERTY_ADDRESS_FIELD_UNIVERSAL_IDENTIFIER,
-      type: FieldType.ADDRESS,
-      name: 'claimPropertyAddress',
-      label: 'Loss Address',
-      description: 'The address of the property associated with this claim',
-      icon: 'IconHome',
-      isNullable: false,
     },
     {
       universalIdentifier: CLAIM_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,

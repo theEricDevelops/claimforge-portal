@@ -1,3 +1,4 @@
+```TypeScript
 /**
  * Logic Function Template
  * 
@@ -66,3 +67,4 @@ export default defineLogicFunction({
     updatedFields: ['fieldName'], // Only trigger when these fields change (optional)
   },
 });
+```

@@ -18,8 +18,8 @@ export default defineObject({
       universalIdentifier: POLICY_PARTY_NAME_FIELD_UNIVERSAL_IDENTIFIER,
       type: FieldType.TEXT,
       name: 'name',
-      label: 'Name',
-      description: 'Display name for the policy insured',
+      label: 'PolicyPartyID',
+      description: 'Internal Policy Identifier',
       icon: 'IconAbc',
     },
     {
