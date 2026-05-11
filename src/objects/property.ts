@@ -1,1 +1,90 @@
-import { defineObject, FieldType, OnDeleteAction, RelationType, STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS } from "twenty-sdk/define";
+import { defineObject, FieldType } from 'twenty-sdk/define';
+import {
+  PROPERTY_OBJECT_UNIVERSAL_IDENTIFIER,
+  PROPERTY_NAME_FIELD_UNIVERSAL_IDENTIFIER,
+  PROPERTY_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
+  PROPERTY_PROPERTY_ADDRESS_FIELD_UNIVERSAL_IDENTIFIER,
+  PROPERTY_YEAR_BUILT_FIELD_UNIVERSAL_IDENTIFIER,
+  PROPERTY_SQUARE_FEET_FIELD_UNIVERSAL_IDENTIFIER,
+  PROPERTY_ROOF_REPLACED_FIELD_UNIVERSAL_IDENTIFIER,
+  PROPERTY_ROOF_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
+  PROPERTY_CONSTRUCTION_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
+} from 'src/constants';
+
+export default defineObject({
+  universalIdentifier: PROPERTY_OBJECT_UNIVERSAL_IDENTIFIER,
+  nameSingular: 'property',
+  namePlural: 'properties',
+  labelSingular: 'Property',
+  labelPlural: 'Properties',
+  icon: 'IconBuilding',
+  labelIdentifierFieldMetadataUniversalIdentifier: PROPERTY_NAME_FIELD_UNIVERSAL_IDENTIFIER,
+  fields: [
+    {
+      universalIdentifier: PROPERTY_NAME_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.TEXT,
+      name: 'name',
+      label: 'Property ID',
+      description: 'Internal Property Identifier',
+      icon: 'IconHome',
+    },
+    {
+      universalIdentifier: PROPERTY_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
+      name: 'propertyType',
+      type: FieldType.SELECT,
+      label: 'Property Type',
+      icon: 'IconBuilding',
+      defaultValue: `'RESIDENTIAL'`,
+      options: [
+        { value: 'RESIDENTIAL', label: 'Residential', position: 0, color: 'blue' },
+        { value: 'COMMERCIAL', label: 'Commercial', position: 1, color: 'green' },
+        { value: 'MULTI_FAMILY', label: 'Multi-family', position: 2, color: 'orange' },
+        { value: 'OTHER', label: 'Other', position: 3, color: 'gray' },
+      ],
+    },
+    {
+      universalIdentifier: PROPERTY_PROPERTY_ADDRESS_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.ADDRESS,
+      name: 'propertyAddress',
+      label: 'Property Address',
+      description: 'The address of the property',
+      icon: 'IconMapPin',
+      isNullable: false,
+    },
+    {
+      universalIdentifier: PROPERTY_YEAR_BUILT_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.NUMBER,
+      name: 'yearBuilt',
+      label: 'Year Built',
+      icon: 'IconCalendar',
+    },
+    {
+      universalIdentifier: PROPERTY_SQUARE_FEET_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.NUMBER,
+      name: 'squareFeet',
+      label: 'Square Feet',
+      icon: 'IconRuler',
+    },
+    {
+      universalIdentifier: PROPERTY_ROOF_REPLACED_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.NUMBER,
+      name: 'roofReplaced',
+      label: 'Roof Replaced',
+      icon: 'IconCalendarCheck',
+    },
+    {
+      universalIdentifier: PROPERTY_ROOF_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.TEXT,
+      name: 'roofType',
+      label: 'Roof Type',
+      icon: 'IconTriangle',
+    },
+    {
+      universalIdentifier: PROPERTY_CONSTRUCTION_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.TEXT,
+      name: 'constructionType',
+      label: 'Construction Type',
+      icon: 'IconCube',
+    },
+  ],
+});

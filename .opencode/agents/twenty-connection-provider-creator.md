@@ -39,7 +39,7 @@ Connection providers live in `src/connections/` directory with `.ts` extension.
 
 ```typescript
 import { defineConnectionProvider } from 'twenty-sdk/define';
-import { PROVIDER_NAME_CONNECTION_UNIVERSAL_IDENTIFIER } from 'src/constants/connection-universal-identifiers';
+import { PROVIDER_NAME_CONNECTION_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineConnectionProvider({
   universalIdentifier: PROVIDER_NAME_CONNECTION_UNIVERSAL_IDENTIFIER,

@@ -4,9 +4,6 @@ export * from './object-universal-identifiers';
 export * from './universal-identifiers';
 export * from './view-navigation-universal-identifiers';
 
-export * from './views';
-export * from './page-layouts';
-
 // Re-export subdirectory constants
 export * from './views';
 
@@ -42,6 +39,9 @@ export * from './pol/pol-relation.identifiers';
 export * from './policy/policy-field.identifiers';
 export * from './policy/policy-relation.identifiers';
 
+export * from './property/property-field.identifiers';
+export * from './property/property-relation.identifiers';
+
 export * from './policyparty/policyparty-field.identifiers';
 export * from './policyparty/policyparty-relation.identifiers';
 
@@ -49,3 +49,10 @@ export * from './policyparty/policyparty-field.identifiers';
 export * from './policyparty/policyparty-relation.identifiers';
 
 export * from './task/task-field.identifiers';
+
+export * from './page-layouts/claim.record';
+export * from './page-layouts/policy.record';
+export * from './page-layouts/estimate.record';
+export * from './page-layouts/payment.record';
+export * from './page-layouts/pol.record';
+export * from './page-layouts/lor.record';

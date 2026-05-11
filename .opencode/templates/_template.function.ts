@@ -13,7 +13,7 @@
 
 import { defineLogicFunction, type DatabaseEventPayload } from 'twenty-sdk/define';
 import { CoreApiClient, type CoreSchema } from 'twenty-client-sdk/core';
-import { YOUR_FUNCTION_UNIVERSAL_IDENTIFIER } from 'src/constants/logic-function-universal-identifiers';
+import { YOUR_FUNCTION_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 /**
  * Handler for the logic function

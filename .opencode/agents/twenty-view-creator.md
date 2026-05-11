@@ -32,8 +32,8 @@ Views live in `src/views/` directory with `.ts` extension.
 Navigation Menu Items live in `src/navigation-menu-items/` directory with `.ts` extension.
 
 **UUID Storage:**
-- View UUIDs go in `src/constants/universal-identifiers.ts`
-- Navigation Menu Item UUIDs go in `src/constants/universal-identifiers.ts` (or `navigation-universal-identifiers.ts`)
+- View UUIDs go in `src/constants/views/<object>.ts`
+- Navigation Menu Item UUIDs go in `src/constants/view-nagivation-universal-identifiers.ts`
 - Generate UUIDs using: `& "tools/generate-uuid-v4.ps1"`
 - Naming convention: `<VIEW_NAME>_VIEW_UNIVERSAL_IDENTIFIER` (uppercase, snake_case)
 
@@ -46,7 +46,7 @@ import {
   OBJECT_UNIVERSAL_IDENTIFIER,
   VIEW_FIELD_1_UUID,
   VIEW_FIELD_2_UUID,
-} from 'src/constants/universal-identifiers';
+} from 'src/constants';
 
 export default defineView({
   universalIdentifier: VIEW_UNIVERSAL_IDENTIFIER,
@@ -145,7 +145,7 @@ sorts: [
 ```typescript
 // In src/navigation-menu-items/view-name-navigation-menu-item.ts
 import { defineNavigationMenuItem } from 'twenty-sdk/define';
-import { VIEW_UNIVERSAL_IDENTIFIER, NAV_ITEM_UID } from 'src/constants/universal-identifiers';
+import { VIEW_UNIVERSAL_IDENTIFIER, NAV_ITEM_UID } from 'src/constants';
 
 export default defineNavigationMenuItem({
   universalIdentifier: NAV_ITEM_UID,

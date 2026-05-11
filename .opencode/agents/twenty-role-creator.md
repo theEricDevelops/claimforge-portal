@@ -39,7 +39,7 @@ Roles live in `src/roles/` directory with `.ts` extension.
 
 ```typescript
 import { defineRole, PermissionFlag, STANDARD_OBJECT_UNIVERSAL_IDENTIFIERS } from 'twenty-sdk/define';
-import { ROLE_NAME_ROLE_UNIVERSAL_IDENTIFIER } from 'src/constants/role-universal-identifiers';
+import { ROLE_NAME_ROLE_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineRole({
   universalIdentifier: ROLE_NAME_ROLE_UNIVERSAL_IDENTIFIER,
@@ -181,7 +181,7 @@ permissionFlags: [
 
 4. **Register in application-config.ts:**
    ```typescript
-   import { DEFAULT_ROLE_UNIVERSAL_IDENTIFIER } from 'src/constants/role-universal-identifiers';
+   import { DEFAULT_ROLE_UNIVERSAL_IDENTIFIER } from 'src/constants';
    export default defineApplication({
      // ...
      defaultRoleUniversalIdentifier: DEFAULT_ROLE_UNIVERSAL_IDENTIFIER,

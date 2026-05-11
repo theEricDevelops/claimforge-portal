@@ -124,7 +124,7 @@
 |-------|------|-------|
 | `policyNumber` | TEXT | Main display |
 | `policyType` | SELECT | `Homeowners`, `Commercial Property`, `Business Owners Policy`, `Other` |
-| `propertyAddress` | ADDRESS | Address of the insured property |
+| `propertyAddress` | RELATION → Property, one-to-many | Address of the insured property |
 | `effectiveDate` | DATE_TIME | |
 | `expirationDate` | DATE_TIME | |
 | `premium` | CURRENCY | |

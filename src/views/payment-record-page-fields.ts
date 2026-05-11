@@ -1,5 +1,6 @@
 import {
   defineView,
+  ViewType,
   generateDefaultFieldUniversalIdentifier,
 } from 'twenty-sdk/define';
 import {
@@ -17,7 +18,7 @@ export default defineView({
   universalIdentifier: PAYMENT_RECORD_PAGE_FIELDS_VIEW_UNIVERSAL_IDENTIFIER,
   name: 'payment-record-page-fields',
   objectUniversalIdentifier: PAYMENT_OBJECT_UNIVERSAL_IDENTIFIER,
-  type: 'FIELDS_WIDGET',
+  type: ViewType.FIELDS_WIDGET,
   icon: 'IconList',
   position: 0,
   fields: [

@@ -39,7 +39,7 @@ AI Agents live in `src/agents/` directory with `.ts` extension.
 
 ```typescript
 import { defineAgent } from 'twenty-sdk/define';
-import { AGENT_NAME_AGENT_UNIVERSAL_IDENTIFIER } from 'src/constants/agent-universal-identifiers';
+import { AGENT_NAME_AGENT_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineAgent({
   universalIdentifier: AGENT_NAME_AGENT_UNIVERSAL_IDENTIFIER,

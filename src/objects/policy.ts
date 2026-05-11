@@ -1,7 +1,6 @@
 import { defineObject, FieldType } from 'twenty-sdk/define';
 import { POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
   POLICY_ID_FIELD_UNIVERSAL_IDENTIFIER,
-  POLICY_PROPERTY_ADDRESS_FIELD_UNIVERSAL_IDENTIFIER,
   POLICY_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
   POLICY_EFFECTIVE_DATE_FIELD_UNIVERSAL_IDENTIFIER,
   POLICY_EXPIRATION_DATE_FIELD_UNIVERSAL_IDENTIFIER,
@@ -27,15 +26,6 @@ export default defineObject({
       label: 'Policy ID',
       description: 'Internal Policy Identifier',
       icon: 'IconAbc',
-    },
-    {
-      universalIdentifier: POLICY_PROPERTY_ADDRESS_FIELD_UNIVERSAL_IDENTIFIER,
-      type: FieldType.ADDRESS,
-      name: 'policyPropertyAddress',
-      label: 'Property Address',
-      description: 'The address of the property associated with this policy',
-      icon: 'IconHome',
-      isNullable: false,
     },
     {
       universalIdentifier: POLICY_TYPE_FIELD_UNIVERSAL_IDENTIFIER,

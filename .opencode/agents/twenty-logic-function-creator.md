@@ -40,7 +40,7 @@ Logic functions live in `src/logic-functions/` with `.function.ts` extension.
 ```typescript
 import { defineLogicFunction, type DatabaseEventPayload } from 'twenty-sdk/define';
 import { CoreApiClient, type CoreSchema } from 'twenty-client-sdk/core';
-import { FUNCTION_NAME_UNIVERSAL_IDENTIFIER } from 'src/constants/logic-function-universal-identifiers';
+import { FUNCTION_NAME_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 const handler = async (params: DatabaseEventPayload) => {
   const client = new CoreApiClient();  // NOT from context

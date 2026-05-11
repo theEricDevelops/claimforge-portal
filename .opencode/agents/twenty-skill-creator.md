@@ -39,7 +39,7 @@ Skills live in `src/skills/` directory with `.ts` extension.
 
 ```typescript
 import { defineSkill } from 'twenty-sdk/define';
-import { SKILL_NAME_SKILL_UNIVERSAL_IDENTIFIER } from 'src/constants/skill-universal-identifiers';
+import { SKILL_NAME_SKILL_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineSkill({
   universalIdentifier: SKILL_NAME_SKILL_UNIVERSAL_IDENTIFIER,

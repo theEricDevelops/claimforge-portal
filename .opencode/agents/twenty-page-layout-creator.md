@@ -31,7 +31,7 @@ You create Twenty CRM page layouts following the exact patterns established in t
 Page layouts live in `src/page-layouts/` directory with `.ts` extension.
 
 **UUID Storage:**
-- Page Layout UUIDs go in `src/constants/page-layout-universal-identifiers.ts`
+- Page Layout UUIDs go in `src/constants/page-layouts/<object>.record.ts`
 - Tab UUIDs go in the same file (with TAB_ naming)
 - Widget UUIDs go in the same file (with WIDGET_ naming)
 - Generate UUIDs using: `& "tools/generate-uuid-v4.ps1"`
@@ -46,7 +46,7 @@ import {
   OBJECT_UNIVERSAL_IDENTIFIER,
   TAB_HOME_UNIVERSAL_IDENTIFIER,
   WIDGET_FIELDS_UNIVERSAL_IDENTIFIER,
-} from 'src/constants/page-layout-universal-identifiers';
+} from 'src/constants';
 
 export default definePageLayout({
   universalIdentifier: LAYOUT_UNIVERSAL_IDENTIFIER,

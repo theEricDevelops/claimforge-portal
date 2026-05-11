@@ -31,7 +31,7 @@ You create Twenty CRM custom objects following the exact patterns established in
 Objects live in `src/objects/` directory with `.ts` extension.
 
 **UUID Storage:**
-- Object UUIDs go in `src/constants/universal-identifiers.ts`
+- Object UUIDs go in `src/constants/object-universal-identifiers.ts`
 - Generate UUIDs using: `& "tools/generate-uuid-v4.ps1"`
 - Naming convention: `<OBJECT>_OBJECT_UNIVERSAL_IDENTIFIER` (uppercase, snake_case)
 
@@ -43,7 +43,7 @@ import {
   OBJECT_UNIVERSAL_IDENTIFIER,
   NAME_FIELD_UNIVERSAL_IDENTIFIER,
   // ... other field UUIDs
-} from 'src/constants/universal-identifiers';
+} from 'src/constants';
 
 export default defineObject({
   universalIdentifier: OBJECT_UNIVERSAL_IDENTIFIER,

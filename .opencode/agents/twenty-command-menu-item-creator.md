@@ -39,7 +39,7 @@ Command menu items live in `src/command-menu-items/` directory with `.ts` extens
 
 ```typescript
 import { defineCommandMenuItem } from 'twenty-sdk/define';
-import { ITEM_NAME_COMMAND_MENU_ITEM_UNIVERSAL_IDENTIFIER } from 'src/constants/navigation-universal-identifiers';
+import { ITEM_NAME_COMMAND_MENU_ITEM_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineCommandMenuItem({
   universalIdentifier: ITEM_NAME_COMMAND_MENU_ITEM_UNIVERSAL_IDENTIFIER,
@@ -68,7 +68,7 @@ Command menu items can link to front components:
 
 ```typescript
 import { defineCommandMenuItem } from 'twenty-sdk/define';
-import { FRONT_COMPONENT_UNIVERSAL_IDENTIFIER } from 'src/constants/front-component-universal-identifiers';
+import { FRONT_COMPONENT_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 export default defineCommandMenuItem({
   universalIdentifier: ITEM_NAME_COMMAND_MENU_ITEM_UNIVERSAL_IDENTIFIER,

@@ -1,6 +1,6 @@
 import { defineLogicFunction, type DatabaseEventPayload } from 'twenty-sdk/define';
 import { CoreApiClient, type CoreSchema } from 'twenty-client-sdk/core';
-import { SYNC_CLAIM_ADDRESS_TO_POLICY_FUNCTION_UNIVERSAL_IDENTIFIER } from 'src/constants/logic-function-universal-identifiers';
+import { SYNC_CLAIM_ADDRESS_TO_POLICY_FUNCTION_UNIVERSAL_IDENTIFIER } from 'src/constants';
 
 const handler = async (params: DatabaseEventPayload) => {
   const client = new CoreApiClient();
