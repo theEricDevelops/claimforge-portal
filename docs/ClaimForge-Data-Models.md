@@ -238,25 +238,25 @@
 
 ---
 
-### PolicyInsureds
+### PolicyParties
 
 | Field | Type | Notes |
 |-------|------|-------|
 | `policy` | RELATION → Policies | |
 | `person` | RELATION → People, nullable | |
 | `company` | RELATION → Companies, nullable | |
-| `insuredType` | SELECT | `Named Insured`, `Additional Insured`, `Mortgagee`, `Loss Payee` |
+| `partyType` | SELECT | `Named Insured`, `Additional Insured`, `Mortgagee`, `Loss Payee` |
 
 ---
 
-### ClaimPeople
+### ClaimContacts
 
 | Field | Type | Notes |
 |-------|------|-------|
 | `claim` | RELATION → Claims | |
 | `person` | RELATION → People | |
-| `role` | SELECT | `Policyholder`, `Claimant`, `Witness`, `Contractor`, `Attorney`, `Adjuster`, `Estimator`, `Other` |
-| `notes` | TEXT | |
+| `role` | SELECT | `Primary Contact`, `Contact`, `Contractor`, `Attorney`, `Adjuster`, `Estimator`, `Appraiser`, `Umpire`, `Other` |
+| `notes` | RICH_TEXT | |
 
 ---
 

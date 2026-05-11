@@ -24,10 +24,10 @@ export default defineObject({
     },
     {
       universalIdentifier: POLICY_PARTY_PARTY_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
-      name: 'insuredType',
-      label: 'Insured Type',
+      name: 'partyType',
+      label: 'Party Type',
       type: FieldType.SELECT,
-      description: 'The type of insured on the policy',
+      description: 'The type of party on the policy',
       icon: 'IconCategory',
       defaultValue: `'NAMED_INSURED'`,
       options: [
