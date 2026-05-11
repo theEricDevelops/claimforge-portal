@@ -35,6 +35,8 @@ export * from './payment/payment-relation.identifiers';
 export * from './person/person-field.identifiers';
 export * from './person/person-relation.identifiers';
 
+export * from './opportunity/opportunity-field.identifiers';
+
 export * from './pol/pol-field.identifiers';
 export * from './pol/pol-relation.identifiers';
 

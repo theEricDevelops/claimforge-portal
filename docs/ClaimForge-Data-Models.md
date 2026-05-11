@@ -7,7 +7,7 @@
 ### People
 
 | Field | Type | Notes |
-|-------|------|-------|
+| ------- | ------ | ------- |
 | `name` | FULL_NAME *(existing)* | Main display |
 | `emails` | EMAILS *(existing)* | |
 | `phones` | PHONES *(existing)* | |
@@ -24,7 +24,7 @@
 ### Companies
 
 | Field | Type | Notes |
-|-------|------|-------|
+| ------- | ------ | ------- |
 | `name` | TEXT *(existing)* | Main display |
 | `domainName` | DOMAIN *(existing)* | |
 | `address` | ADDRESS *(existing)* | |
@@ -38,7 +38,7 @@
 ### Opportunities *(Leads)*
 
 | Field | Type | Notes |
-|-------|------|-------|
+| ------- | ------ | ------- |
 | `name` | TEXT *(existing)* | Main display |
 | `amount` | CURRENCY *(existing)* | |
 | `closeDate` | DATE_TIME *(existing)* | |
@@ -60,7 +60,7 @@
 ### Tasks
 
 | Field | Type | Notes |
-|-------|------|-------|
+| ------- | ------ | ------- |
 | `title` | TEXT *(existing)* | Main display |
 | `bodyV2` | RICH_TEXT_V2 *(existing)* | |
 | `dueAt` | DATE_TIME *(existing)* | |
@@ -76,7 +76,7 @@
 ### Notes
 
 | Field | Type | Notes |
-|-------|------|-------|
+| ------- | ------ | ------- |
 | `title` | TEXT *(existing)* | Main display |
 | `bodyV2` | RICH_TEXT_V2 *(existing)* | |
 
@@ -87,7 +87,7 @@
 ### Message / Emails
 
 | Field | Type | Notes |
-|-------|------|-------|
+| ------- | ------ | ------- |
 | *(all existing fields)* | | `direction`, `subject`, `textBody`, `htmlBody`, etc. |
 | `claim` | RELATION → Claims | Direct link to associate email with a specific claim |
 
@@ -102,7 +102,7 @@
 ### Claim
 
 | Field | Type | Notes |
-|-------|------|-------|
+| ------- | ------ | ------- |
 | `claimNumber` | TEXT, unique | Main display |
 | `name` | TEXT | Descriptive name - should follow the format `[Last Name or Company Name] \| [Insurance Carrier Name] \| [Claim Number]` |
 | `lossDate` | DATE_TIME | Date of loss |
@@ -112,7 +112,7 @@
 | `description` | RICH_TEXT_V2 | |
 | `policy` | RELATION → Policies | One policy → many claims; insured inherited via PolicyInsureds |
 
-**Junction relations:** `ClaimPeople`, `ClaimMortgageCompanies`, `ClaimAdjusters`
+**Junction relations:** `ClaimContacts`
 **Standard morphs:** `NoteTarget`, `TaskTarget`, `Attachment`, `TimelineActivity`
 
 ---
@@ -120,7 +120,7 @@
 ### Policy
 
 | Field | Type | Notes |
-|-------|------|-------|
+| ------- | ------ | ------- |
 | `policyNumber` | TEXT | Main display |
 | `policyType` | SELECT | `Homeowners`, `Commercial Property`, `Business Owners Policy`, `Other` |
 | `propertyAddress` | RELATION → Property, one-to-many | Address of the insured property |
@@ -256,19 +256,7 @@
 | `claim` | RELATION → Claims | |
 | `person` | RELATION → People | |
 | `role` | SELECT | `Primary Contact`, `Contact`, `Contractor`, `Attorney`, `Adjuster`, `Estimator`, `Appraiser`, `Umpire`, `Other` |
-| `notes` | RICH_TEXT | |
-
----
-
-### ClaimAdjusters
-
-| Field | Type | Notes |
-|-------|------|-------|
-| `claim` | RELATION → Claims | |
-| `adjuster` | RELATION → People | Carrier adjuster |
-| `assignedDate` | DATE_TIME | |
-| `unassignedDate` | DATE_TIME, nullable | |
-| `isCurrent` | BOOLEAN | True for the active adjuster |
+| `notes` | RICH_TEXT_V2 | |
 
 ---
 
@@ -286,37 +274,29 @@
 ## Entity Relationship Summary
 
 ```
-People ─────< ClaimPeople >──── Claims ────> Policy ────< PolicyInsureds >────┬─── People
-     │           │                      │         │                          │
-     │           │                      │         │                          └─── Companies
-     │           │                      │         │
-     │           │                      │         └─── Coverages (many)
-     │           │                      │
-     │           │                      ├───> LOR
-     │           │                      ├───> POL (many)
-     │           │                      ├───> Estimates (many)
-     │           │                      └───> Payments (many)
-     │           │
-     │           └───< ClaimMortgageCompanies >──── Companies (Mortgage)
-     │                          │
-     │                          └─── contactPerson → People
-     │
-     └───< ClaimAdjusters >──── Claims
-           │
-           └─── assignedDate, unassignedDate, isCurrent
+People ─────< ClaimContacts >──── Claims ────> Policy ────< PolicyParty >────┬─── People
+      │                                        │         │                  │
+      │                                        │         │                  └─── Companies
+      │                                        │         │
+      │                                        │         └─── Coverages (many)
+      │                                        │
+      │                                        ├───> LOR
+      │                                        ├───> POL (many)
+      │                                        ├───> Estimates (many)
+      │                                        └───> Payments (many)
 
 Companies ────> Policies (as carrier)
-     │
-     └───> Payments (as payer)
+    │
+    └───> Payments (as payer)
 
 Opportunities (Leads) — standalone, tracks UTM fields and leadType
 
 Tasks ← assignedBy → WorkspaceMember
-     ← assignee → WorkspaceMember
-     ← linked via TaskTarget → any object
+    ← assignee → WorkspaceMember
+    ← linked via TaskTarget → any object
 
 Notes ← linked via NoteTarget → any object
 
 Emails ← claim relation → Claims
-       ← participants → People/Companies
+      ← participants → People/Companies
 ```
