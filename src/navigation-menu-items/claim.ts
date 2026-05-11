@@ -1,10 +1,14 @@
 import { defineNavigationMenuItem, NavigationMenuItemType } from 'twenty-sdk/define';
+import {
+  CLAIM_NAV_ITEM_UNIVERSAL_IDENTIFIER,
+  CLAIM_OBJECT_UNIVERSAL_IDENTIFIER,
+} from 'src/constants';
 
 export default defineNavigationMenuItem({
-  universalIdentifier: 'e15e8990-dfc5-4808-a3dc-b2ede0a6971f',
+  universalIdentifier: CLAIM_NAV_ITEM_UNIVERSAL_IDENTIFIER,
   name: 'claim',
   icon: 'IconList',
   position: 0,
   type: NavigationMenuItemType.OBJECT,
-  targetObjectUniversalIdentifier: 'fd4aacf6-b812-42b3-8ec3-4f0813e626e1',
+  targetObjectUniversalIdentifier: CLAIM_OBJECT_UNIVERSAL_IDENTIFIER,
 });

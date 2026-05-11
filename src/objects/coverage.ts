@@ -9,7 +9,7 @@ import {
     COVERAGE_AS_INCURRED_FIELD_UNIVERSAL_IDENTIFIER,
     COVERAGE_DESCRIPTION_FIELD_UNIVERSAL_IDENTIFIER,
 } from "src/constants"
-import { randomUUID } from "crypto"
+
 
 export default defineObject({
     universalIdentifier: COVERAGE_OBJECT_UNIVERSAL_IDENTIFIER,
@@ -26,7 +26,6 @@ export default defineObject({
             label: "Coverage ID",
             type: FieldType.TEXT,
             isNullable: false,
-            defaultValue: randomUUID()
         },
         {
             universalIdentifier: COVERAGE_TYPE_FIELD_UNIVERSAL_IDENTIFIER,

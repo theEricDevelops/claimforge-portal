@@ -1,10 +1,14 @@
 import { defineNavigationMenuItem, NavigationMenuItemType } from 'twenty-sdk/define';
+import {
+  ESTIMATE_NAV_ITEM_UNIVERSAL_IDENTIFIER,
+  ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
+} from 'src/constants';
 
 export default defineNavigationMenuItem({
-  universalIdentifier: '5d7e7328-0308-4550-9231-82783e18e0b6',
+  universalIdentifier: ESTIMATE_NAV_ITEM_UNIVERSAL_IDENTIFIER,
   name: 'estimate',
   icon: 'IconList',
   position: 0,
   type: NavigationMenuItemType.OBJECT,
-  targetObjectUniversalIdentifier: 'e84b8087-ff64-4234-a963-663a68e6f356',
+  targetObjectUniversalIdentifier: ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
 });

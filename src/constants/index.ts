@@ -4,7 +4,12 @@ export * from './object-universal-identifiers';
 export * from './universal-identifiers';
 export * from './view-navigation-universal-identifiers';
 
+export * from './views';
+export * from './page-layouts';
+
 // Re-export subdirectory constants
+export * from './views';
+
 export * from './claim/claim-field.identifiers';
 export * from './claim/claim-junction.identifiers';
 export * from './claim/claim-relation.identifiers';

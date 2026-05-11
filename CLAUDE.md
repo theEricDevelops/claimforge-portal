@@ -36,6 +36,7 @@
 - Each object's first field should be a text field called `name` that serves as the main display field for that object. The label for this field should be the primary identifier for the object, such as "Claim ID" (the internal identifier for a claim file) or "Estimate Number" (the internal identifier for an estimate). These will be automatically generated based on the contents of the record using a hook after the record is created, and will not be editable by the user.
 - All fields should include an icon which is in the list of icons found within Twenty CRM already. Do not make up icon names. Attempt to use unique icons.
 - DO NOT MODIFY the `manifest.json` or any other files within the `.twenty`, `.github`, or `.yarn` directories without explicitly being told to do so and you verifying that is the user's intent.
+- DO NOT MODIFY the `application-config.ts` file for any reason unless explicited told to do so.
 
 ## Common Pitfalls
 

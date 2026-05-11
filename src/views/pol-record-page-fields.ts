@@ -3,27 +3,36 @@ import {
   ViewType,
   generateDefaultFieldUniversalIdentifier,
 } from 'twenty-sdk/define';
-import { POL_NAME_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants';
+import {
+  POL_OBJECT_UNIVERSAL_IDENTIFIER,
+  POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_RECORD_PAGE_FIELDS_VIEW,
+  POL_NAME_RECORD_PAGE_VIEW_FIELD,
+  POL_CREATED_AT_RECORD_PAGE_VIEW_FIELD,
+  POL_UPDATED_AT_RECORD_PAGE_VIEW_FIELD,
+  POL_CREATED_BY_RECORD_PAGE_VIEW_FIELD,
+  POL_UPDATED_BY_RECORD_PAGE_VIEW_FIELD,
+} from 'src/constants';
 
 export default defineView({
-  universalIdentifier: '1143d2e6-3248-4d9e-8cc5-c40c2eb4abe6',
+  universalIdentifier: POL_RECORD_PAGE_FIELDS_VIEW,
   name: 'pol-record-page-fields',
-  objectUniversalIdentifier: '9e3a6e19-0c8c-4fc7-b8ed-c42acaa68498',
+  objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
   type: ViewType.FIELDS_WIDGET,
   icon: 'IconList',
   position: 0,
   fields: [
   {
-    universalIdentifier: 'b3edec71-bacd-46da-a665-c3020b1566ff',
+    universalIdentifier: POL_NAME_RECORD_PAGE_VIEW_FIELD,
     fieldMetadataUniversalIdentifier: POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,
     size: 200,
   },
   {
-    universalIdentifier: 'edaa3e52-17b3-43ac-b672-41392ab2d775',
+    universalIdentifier: POL_CREATED_AT_RECORD_PAGE_VIEW_FIELD,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
-      objectUniversalIdentifier: '9e3a6e19-0c8c-4fc7-b8ed-c42acaa68498',
+      objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'createdAt',
     }),
     position: 1,
@@ -31,9 +40,9 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: 'da909a5d-6d83-47f7-a369-5df825697bc6',
+    universalIdentifier: POL_UPDATED_AT_RECORD_PAGE_VIEW_FIELD,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
-      objectUniversalIdentifier: '9e3a6e19-0c8c-4fc7-b8ed-c42acaa68498',
+      objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'updatedAt',
     }),
     position: 2,
@@ -41,9 +50,9 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: '4303ffb8-a955-420c-9264-b8eeae4f51c6',
+    universalIdentifier: POL_CREATED_BY_RECORD_PAGE_VIEW_FIELD,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
-      objectUniversalIdentifier: '9e3a6e19-0c8c-4fc7-b8ed-c42acaa68498',
+      objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'createdBy',
     }),
     position: 3,
@@ -51,9 +60,9 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: '4fdd8eb3-b472-4134-9f0e-f00f19d72b36',
+    universalIdentifier: POL_UPDATED_BY_RECORD_PAGE_VIEW_FIELD,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
-      objectUniversalIdentifier: '9e3a6e19-0c8c-4fc7-b8ed-c42acaa68498',
+      objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'updatedBy',
     }),
     position: 4,

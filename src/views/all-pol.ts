@@ -1,15 +1,20 @@
 import { defineView } from 'twenty-sdk/define';
-import { POL_NAME_FIELD_UNIVERSAL_IDENTIFIER } from 'src/constants';
+import {
+  POL_OBJECT_UNIVERSAL_IDENTIFIER,
+  POL_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
+  POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_NAME_VIEW_FIELD,
+} from 'src/constants';
 
 export default defineView({
-  universalIdentifier: 'ba71e44f-6892-4601-8593-20617b2265a2',
+  universalIdentifier: POL_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
   name: 'all-pol',
-  objectUniversalIdentifier: '9e3a6e19-0c8c-4fc7-b8ed-c42acaa68498',
+  objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
   icon: 'IconList',
   position: 0,
   fields: [
   {
-    universalIdentifier: 'eebfdedb-f776-4e5d-afb9-b9b7dd52f1c7',
+    universalIdentifier: POL_NAME_VIEW_FIELD,
     fieldMetadataUniversalIdentifier: POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,

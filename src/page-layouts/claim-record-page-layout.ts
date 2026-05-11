@@ -1,38 +1,49 @@
 import { definePageLayout, PageLayoutTabLayoutMode } from 'twenty-sdk/define';
+import {
+  CLAIM_OBJECT_UNIVERSAL_IDENTIFIER,
+  CLAIM_RECORD_PAGE_FIELDS_VIEW,
+} from 'src/constants';
+import {
+  CLAIM_RECORD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIER,
+  CLAIM_RECORD_PAGE_LAYOUT_HOME_TAB_UNIVERSAL_IDENTIFIER,
+  CLAIM_RECORD_PAGE_LAYOUT_HOME_FIELDS_WIDGET_UNIVERSAL_IDENTIFIER,
+  CLAIM_RECORD_PAGE_LAYOUT_TIMELINE_TAB_UNIVERSAL_IDENTIFIER,
+  CLAIM_RECORD_PAGE_LAYOUT_TIMELINE_WIDGET_UNIVERSAL_IDENTIFIER,
+} from 'src/constants/page-layouts';
 
 export default definePageLayout({
-  universalIdentifier: '1799ab7f-b3d4-4615-9d7b-eda995c1dd3d',
+  universalIdentifier: CLAIM_RECORD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIER,
   name: 'Default Claim Layout',
   type: 'RECORD_PAGE',
-  objectUniversalIdentifier: 'fd4aacf6-b812-42b3-8ec3-4f0813e626e1',
+  objectUniversalIdentifier: CLAIM_OBJECT_UNIVERSAL_IDENTIFIER,
   tabs: [
     {
-      universalIdentifier: '43452510-b682-4ede-b9b9-22a41e102122',
+      universalIdentifier: CLAIM_RECORD_PAGE_LAYOUT_HOME_TAB_UNIVERSAL_IDENTIFIER,
       title: 'Home',
       position: 10,
       icon: 'IconHome',
       layoutMode: PageLayoutTabLayoutMode.VERTICAL_LIST,
       widgets: [
         {
-          universalIdentifier: '52938734-c2ab-471f-871c-2018da28ea84',
+          universalIdentifier: CLAIM_RECORD_PAGE_LAYOUT_HOME_FIELDS_WIDGET_UNIVERSAL_IDENTIFIER,
           title: 'Fields',
           type: 'FIELDS',
           configuration: {
             configurationType: 'FIELDS',
-            viewUniversalIdentifier: '66c1e43b-27e2-4f84-bf00-a9096fe6e1de',
+            viewUniversalIdentifier: CLAIM_RECORD_PAGE_FIELDS_VIEW,
           },
         },
       ],
     },
     {
-      universalIdentifier: '5f7716ed-d150-4005-b679-24581535ec46',
+      universalIdentifier: CLAIM_RECORD_PAGE_LAYOUT_TIMELINE_TAB_UNIVERSAL_IDENTIFIER,
       title: 'Timeline',
       position: 20,
       icon: 'IconTimelineEvent',
       layoutMode: PageLayoutTabLayoutMode.CANVAS,
       widgets: [
         {
-          universalIdentifier: 'f87966bf-08ac-466f-9596-c4c623739548',
+          universalIdentifier: CLAIM_RECORD_PAGE_LAYOUT_TIMELINE_WIDGET_UNIVERSAL_IDENTIFIER,
           title: 'Timeline',
           type: 'TIMELINE',
           configuration: {

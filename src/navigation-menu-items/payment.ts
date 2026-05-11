@@ -1,10 +1,14 @@
 import { defineNavigationMenuItem, NavigationMenuItemType } from 'twenty-sdk/define';
+import {
+  PAYMENT_NAV_ITEM_UNIVERSAL_IDENTIFIER,
+  PAYMENT_OBJECT_UNIVERSAL_IDENTIFIER,
+} from 'src/constants';
 
 export default defineNavigationMenuItem({
-  universalIdentifier: '3d4418fc-b9da-497f-b641-2b10b7137eaf',
+  universalIdentifier: PAYMENT_NAV_ITEM_UNIVERSAL_IDENTIFIER,
   name: 'payment',
   icon: 'IconList',
   position: 0,
   type: NavigationMenuItemType.OBJECT,
-  targetObjectUniversalIdentifier: 'd7f3da43-3cae-43e0-aeab-c55a1dfd56f1',
+  targetObjectUniversalIdentifier: PAYMENT_OBJECT_UNIVERSAL_IDENTIFIER,
 });

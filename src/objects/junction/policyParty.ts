@@ -1,18 +1,27 @@
 import { defineObject, FieldType } from 'twenty-sdk/define';
 import { 
   POLICY_PARTY_OBJECT_UNIVERSAL_IDENTIFIER,
+  POLICY_PARTY_NAME_FIELD_UNIVERSAL_IDENTIFIER,
   POLICY_PARTY_PARTY_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants';
 
 export default defineObject({
   universalIdentifier: POLICY_PARTY_OBJECT_UNIVERSAL_IDENTIFIER,
-  nameSingular: 'policyInsured',
-  namePlural: 'policyInsureds',
-  labelSingular: 'Policy Insured',
-  labelPlural: 'Policy Insureds',
+  nameSingular: 'policyParty',
+  namePlural: 'policyParties',
+  labelSingular: 'Policy Party',
+  labelPlural: 'Policy Parties',
   icon: 'IconUser',
-  labelIdentifierFieldMetadataUniversalIdentifier: POLICY_PARTY_PARTY_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
+  labelIdentifierFieldMetadataUniversalIdentifier: POLICY_PARTY_NAME_FIELD_UNIVERSAL_IDENTIFIER,
   fields: [
+    {
+      universalIdentifier: POLICY_PARTY_NAME_FIELD_UNIVERSAL_IDENTIFIER,
+      type: FieldType.TEXT,
+      name: 'name',
+      label: 'Name',
+      description: 'Display name for the policy insured',
+      icon: 'IconAbc',
+    },
     {
       universalIdentifier: POLICY_PARTY_PARTY_TYPE_FIELD_UNIVERSAL_IDENTIFIER,
       name: 'insuredType',

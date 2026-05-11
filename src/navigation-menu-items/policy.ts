@@ -1,10 +1,14 @@
 import { defineNavigationMenuItem, NavigationMenuItemType } from 'twenty-sdk/define';
+import {
+  POLICY_NAV_ITEM_UNIVERSAL_IDENTIFIER,
+  POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
+} from 'src/constants';
 
 export default defineNavigationMenuItem({
-  universalIdentifier: '110c18f5-5df4-4426-922c-a3ccf381e2a5',
+  universalIdentifier: POLICY_NAV_ITEM_UNIVERSAL_IDENTIFIER,
   name: 'policy',
   icon: 'IconList',
   position: 0,
   type: NavigationMenuItemType.OBJECT,
-  targetObjectUniversalIdentifier: 'fee66fdc-7c77-4318-a0ba-be08109677c3',
+  targetObjectUniversalIdentifier: POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
 });
