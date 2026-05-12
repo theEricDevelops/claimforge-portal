@@ -1,15 +1,21 @@
 import { defineView } from 'twenty-sdk/define';
+import {
+  CLAIM_CONTACT_OBJECT_UNIVERSAL_IDENTIFIER,
+  CLAIM_CONTACT_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
+  CLAIM_CONTACT_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  CLAIM_CONTACT_NAME_FIELD_UNIVERSAL_IDENTIFIER
+} from 'src/constants';
 
 export default defineView({
-  universalIdentifier: '5fb952d8-a210-4942-bb40-ac918176f1d8',
+  universalIdentifier: CLAIM_CONTACT_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
   name: 'all-claim-contact',
-  objectUniversalIdentifier: '45e3a15e-7792-49c0-b511-adeaa9ecf120',
+  objectUniversalIdentifier: CLAIM_CONTACT_OBJECT_UNIVERSAL_IDENTIFIER,
   icon: 'IconList',
   position: 0,
   fields: [
   {
-    universalIdentifier: 'dd26bde1-aee6-4ef0-8f27-66f4c07e5e00',
-    fieldMetadataUniversalIdentifier: 'b407f83f-fe30-47cc-be4d-9f877d119fc1',
+    universalIdentifier: CLAIM_CONTACT_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+    fieldMetadataUniversalIdentifier: CLAIM_CONTACT_NAME_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,
     size: 200,

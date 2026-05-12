@@ -1,6 +1,8 @@
 export * from './claim/record-page.identifiers';
 export * from './claim/view.identifiers';
 
+export * from './claim-contact/view.identifiers';
+
 export * from './coverage/view.identifiers';
 
 export * from './estimate/record-page.identifiers';

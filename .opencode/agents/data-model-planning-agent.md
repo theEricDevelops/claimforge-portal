@@ -1,7 +1,6 @@
 ---
 description: Plans data model changes needed for future features in ClaimForge
 mode: subagent
-model: opencode/hy3-review-free
 permission:
    "Twenty_*": allow
    "MCP_*": allow
@@ -29,6 +28,7 @@ You help plan data model changes for ClaimForge based on upcoming features.
 ### 1. Analyze Feature Requirements
 
 When given a new feature, you:
+
 1. Read `docs/ClaimForge-Data-Models.md` to understand current model
 2. Identify which objects, fields, or relations need changes
 3. Check existing objects in `src/objects/` and fields in `src/fields/`
@@ -89,17 +89,20 @@ Always produce plans in this format:
 ### 3. Available Resources
 
 **Data Model Documentation:**
+
 - `docs/ClaimForge-Data-Models.md` — Complete current data model
 - `CLAUDE.md` — Project conventions and requirements
 
 **Existing Code:**
+
 - `src/objects/` — All custom objects
 - `src/fields/` — All relation fields
 - `src/views/` — All views
 - `src/navigation-menu-items/` — All nav items
-- `src/page-layouts/` — All record page layouts
+- `src/views/<object>/` — All record page layouts (named `{object}.page-layout.ts`)
 
 **Constants Files:**
+
 - `src/constants/universal-identifiers.ts` — Object/Field/View UUIDs
 - `src/constants/logic-function-universal-identifiers.ts` — Logic Function UUIDs
 - `src/constants/role-universal-identifiers.ts` — Role UUIDs
@@ -109,12 +112,14 @@ Always produce plans in this format:
 ### 4. Planning Guidelines
 
 **Check before planning:**
+
 1. Is there already an object that can be extended?
 2. Is there a standard object (People, Companies) that could be used?
 3. Can a relation solve this instead of a new object?
 4. Does this need a junction object (many-to-many)?
 
 **Consider:**
+
 - Which agent should implement each part?
   - `twenty-object-creator` — New objects
   - `twenty-field-creator` — New fields/relations
@@ -126,6 +131,7 @@ Always produce plans in this format:
 ### 5. Common Patterns to Reference
 
 **Standard Objects Available:**
+
 - `People` — Contacts, adjusters, estimators
 - `Companies` — Carriers, contractors, mortgage companies
 - `Opportunities` — Leads
@@ -134,6 +140,7 @@ Always produce plans in this format:
 - `Messages` — Emails
 
 **Custom Objects Today:**
+
 - `Claims` — Insurance claims
 - `Policies` — Insurance policies
 - `Coverages` — Policy coverages
@@ -143,10 +150,9 @@ Always produce plans in this format:
 - `POL` — Proof of Loss
 
 **Junction Objects (Many-to-Many):**
-- `PolicyInsureds` — Policies ↔ People/Companies
-- `ClaimPeople` — Claims ↔ People (with roles)
-- `ClaimMortgageCompanies` — Claims ↔ Mortgage Companies
-- `ClaimAdjusters` — Claims ↔ Adjuster assignments
+
+- `PolicyParty` — Policies ↔ People/Companies
+- `ClaimContact` — Claims ↔ People (with roles)
 
 ## Steps to Plan a Feature
 
@@ -176,6 +182,7 @@ Always produce plans in this format:
 ## Questions to Ask User
 
 Before planning, clarify:
+
 1. What is the feature? (brief description)
 2. What data needs to be captured?
 3. Are there related objects already? (mention them)
