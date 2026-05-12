@@ -3,7 +3,7 @@ import {
   PAYMENT_OBJECT_UNIVERSAL_IDENTIFIER,
   PAYMENT_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
   PAYMENT_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
-  PAYMENT_NAME_VIEW_FIELD,
+  export const PAYMENT_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants';
 
 export default defineView({
@@ -14,7 +14,7 @@ export default defineView({
   position: 0,
   fields: [
   {
-    universalIdentifier: PAYMENT_NAME_VIEW_FIELD,
+    universalIdentifier: PAYMENT_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFER,
     fieldMetadataUniversalIdentifier: PAYMENT_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,

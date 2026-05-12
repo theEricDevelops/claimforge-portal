@@ -3,7 +3,7 @@ import {
   ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
   ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
   ESTIMATE_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
-  ESTIMATE_NAME_VIEW_FIELD,
+  ESTIMATE_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants';
 
 export default defineView({
@@ -14,7 +14,7 @@ export default defineView({
   position: 0,
   fields: [
   {
-    universalIdentifier: ESTIMATE_NAME_VIEW_FIELD,
+    universalIdentifier: ESTIMATE_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,

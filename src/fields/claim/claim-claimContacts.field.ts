@@ -10,6 +10,7 @@ export default defineField({
   universalIdentifier: CLAIMS_CLAIM_CONTACTS_RELATION_FIELD_UNIVERSAL_IDENTIFIER,
   name: 'claimContacts',
   label: 'Claim Contacts',
+  description: 'Contacts related to this claim.',
   type: FieldType.RELATION,
   icon: 'IconUsers',
   objectUniversalIdentifier: CLAIM_OBJECT_UNIVERSAL_IDENTIFIER,

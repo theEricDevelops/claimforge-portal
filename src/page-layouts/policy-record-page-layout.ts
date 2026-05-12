@@ -1,12 +1,10 @@
 import { definePageLayout, PageLayoutTabLayoutMode } from 'twenty-sdk/define';
-import {
-  POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
-  POLICY_RECORD_PAGE_FIELDS_VIEW,
-  POLICY_RECORD_PAGE_LAYOUT_UNIVERSAL_IDENTIFIER,
+import { POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
   POLICY_RECORD_PAGE_LAYOUT_HOME_TAB_UNIVERSAL_IDENTIFIER,
   POLICY_RECORD_PAGE_LAYOUT_HOME_FIELDS_WIDGET_UNIVERSAL_IDENTIFIER,
   POLICY_RECORD_PAGE_LAYOUT_TIMELINE_TAB_UNIVERSAL_IDENTIFIER,
   POLICY_RECORD_PAGE_LAYOUT_TIMELINE_WIDGET_UNIVERSAL_IDENTIFIER,
+  POLICY_RECORD_PAGE_FIELDS_VIEW_UNIVERSAL_IDENTIFIER,
 } from 'src/constants';
 
 export default definePageLayout({
@@ -28,7 +26,7 @@ export default definePageLayout({
           type: 'FIELDS',
           configuration: {
             configurationType: 'FIELDS',
-            viewUniversalIdentifier: POLICY_RECORD_PAGE_FIELDS_VIEW,
+            viewUniversalIdentifier: POLICY_RECORD_PAGE_FIELDS_VIEW_UNIVERSAL_IDENTIFIER,
           },
         },
       ],

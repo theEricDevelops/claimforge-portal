@@ -1,0 +1,6 @@
+// Coverage Object View Fields
+export const COVERAGE_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER = 'cb6112de-6673-4d76-b910-ca7f029bbfb3';
+
+// Coverage Index View
+export const COVERAGE_INDEX_VIEW_UNIVERSAL_IDENTIFIER = '8810c17c-d4b7-412b-b698-85555c4d360f';
+export const COVERAGE_NAV_ITEM_UNIVERSAL_IDENTIFIER = 'b457e841-0bba-46db-9bea-a7104997d2eb';

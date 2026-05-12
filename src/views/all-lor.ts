@@ -3,7 +3,7 @@ import {
   LOR_OBJECT_UNIVERSAL_IDENTIFIER,
   LOR_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
   LOR_NAME_FIELD_UNIVERSAL_IDENTIFIER,
-  LOR_NAME_VIEW_FIELD,
+  LOR_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants';
 
 export default defineView({
@@ -14,7 +14,7 @@ export default defineView({
   position: 0,
   fields: [
   {
-    universalIdentifier: LOR_NAME_VIEW_FIELD,
+    universalIdentifier: LOR_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: LOR_NAME_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,

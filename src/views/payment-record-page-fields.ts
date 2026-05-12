@@ -7,11 +7,11 @@ import {
   PAYMENT_OBJECT_UNIVERSAL_IDENTIFIER,
   PAYMENT_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
   PAYMENT_RECORD_PAGE_FIELDS_VIEW_UNIVERSAL_IDENTIFIER,
-  PAYMENT_NUMBER_RECORD_PAGE_VIEW_FIELD,
-  PAYMENT_CREATED_AT_RECORD_PAGE_VIEW_FIELD,
-  PAYMENT_UPDATED_AT_RECORD_PAGE_VIEW_FIELD,
-  PAYMENT_CREATED_BY_RECORD_PAGE_VIEW_FIELD,
-  PAYMENT_UPDATED_BY_RECORD_PAGE_VIEW_FIELD,
+  PAYMENT_NUMBER_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  PAYMENT_CREATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  PAYMENT_UPDATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  PAYMENT_CREATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  PAYMENT_UPDATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants';
 
 export default defineView({
@@ -23,14 +23,14 @@ export default defineView({
   position: 0,
   fields: [
   {
-    universalIdentifier: PAYMENT_NUMBER_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: PAYMENT_NUMBER_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: PAYMENT_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,
     size: 200,
   },
   {
-    universalIdentifier: PAYMENT_CREATED_AT_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: PAYMENT_CREATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: PAYMENT_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'createdAt',
@@ -40,7 +40,7 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: PAYMENT_UPDATED_AT_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: PAYMENT_UPDATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: PAYMENT_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'updatedAt',
@@ -50,7 +50,7 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: PAYMENT_CREATED_BY_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: PAYMENT_CREATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: PAYMENT_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'createdBy',
@@ -60,7 +60,7 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: PAYMENT_UPDATED_BY_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: PAYMENT_UPDATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: PAYMENT_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'updatedBy',

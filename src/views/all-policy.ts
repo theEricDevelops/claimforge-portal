@@ -2,7 +2,7 @@ import {
   POLICY_OBJECT_UNIVERSAL_IDENTIFIER,
   POLICY_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
   POLICY_ID_FIELD_UNIVERSAL_IDENTIFIER,
-  POLICY_NAME_VIEW_FIELD,
+  POLICY_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants';
 import { defineView } from 'twenty-sdk/define';
 
@@ -14,7 +14,7 @@ export default defineView({
   position: 0,
   fields: [
   {
-    universalIdentifier: POLICY_NAME_VIEW_FIELD,
+    universalIdentifier: POLICY_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: POLICY_ID_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,

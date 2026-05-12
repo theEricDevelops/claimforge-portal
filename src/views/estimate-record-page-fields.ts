@@ -6,16 +6,16 @@ import {
 import {
   ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
   ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
-  ESTIMATE_RECORD_PAGE_FIELDS_VIEW,
-  ESTIMATE_NUMBER_RECORD_PAGE_VIEW_FIELD,
-  ESTIMATE_CREATED_AT_RECORD_PAGE_VIEW_FIELD,
-  ESTIMATE_UPDATED_AT_RECORD_PAGE_VIEW_FIELD,
-  ESTIMATE_CREATED_BY_RECORD_PAGE_VIEW_FIELD,
-  ESTIMATE_UPDATED_BY_RECORD_PAGE_VIEW_FIELD,
+  ESTIMATE_RECORD_PAGE_FIELDS_VIEW_UNIVERSAL_IDENTIFIER,
+  ESTIMATE_NUMBER_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  ESTIMATE_CREATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  ESTIMATE_UPDATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  ESTIMATE_CREATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  ESTIMATE_UPDATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants';
 
 export default defineView({
-  universalIdentifier: ESTIMATE_RECORD_PAGE_FIELDS_VIEW,
+  universalIdentifier: ESTIMATE_RECORD_PAGE_FIELDS_VIEW_UNIVERSAL_IDENTIFIER,
   name: 'estimate-record-page-fields',
   objectUniversalIdentifier: ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
   type: ViewType.FIELDS_WIDGET,
@@ -23,14 +23,14 @@ export default defineView({
   position: 0,
   fields: [
   {
-    universalIdentifier: ESTIMATE_NUMBER_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: ESTIMATE_NUMBER_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: ESTIMATE_NUMBER_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,
     size: 200,
   },
   {
-    universalIdentifier: ESTIMATE_CREATED_AT_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: ESTIMATE_CREATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'createdAt',
@@ -40,7 +40,7 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: ESTIMATE_UPDATED_AT_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: ESTIMATE_UPDATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'updatedAt',
@@ -50,7 +50,7 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: ESTIMATE_CREATED_BY_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: ESTIMATE_CREATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'createdBy',
@@ -60,7 +60,7 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: ESTIMATE_UPDATED_BY_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: ESTIMATE_UPDATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: ESTIMATE_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'updatedBy',

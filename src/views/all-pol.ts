@@ -3,7 +3,7 @@ import {
   POL_OBJECT_UNIVERSAL_IDENTIFIER,
   POL_INDEX_VIEW_UNIVERSAL_IDENTIFIER,
   POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
-  POL_NAME_VIEW_FIELD,
+  POL_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants';
 
 export default defineView({
@@ -14,7 +14,7 @@ export default defineView({
   position: 0,
   fields: [
   {
-    universalIdentifier: POL_NAME_VIEW_FIELD,
+    universalIdentifier: POL_NAME_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,

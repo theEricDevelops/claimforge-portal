@@ -6,16 +6,16 @@ import {
 import {
   POL_OBJECT_UNIVERSAL_IDENTIFIER,
   POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
-  POL_RECORD_PAGE_FIELDS_VIEW,
-  POL_NAME_RECORD_PAGE_VIEW_FIELD,
-  POL_CREATED_AT_RECORD_PAGE_VIEW_FIELD,
-  POL_UPDATED_AT_RECORD_PAGE_VIEW_FIELD,
-  POL_CREATED_BY_RECORD_PAGE_VIEW_FIELD,
-  POL_UPDATED_BY_RECORD_PAGE_VIEW_FIELD,
+  POL_RECORD_PAGE_FIELDS_VIEW_UNIVERSAL_IDENTIFIER,
+  POL_NAME_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_CREATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_UPDATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_CREATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
+  POL_UPDATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
 } from 'src/constants';
 
 export default defineView({
-  universalIdentifier: POL_RECORD_PAGE_FIELDS_VIEW,
+  universalIdentifier: POL_RECORD_PAGE_FIELDS_VIEW_UNIVERSAL_IDENTIFIER,
   name: 'pol-record-page-fields',
   objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
   type: ViewType.FIELDS_WIDGET,
@@ -23,14 +23,14 @@ export default defineView({
   position: 0,
   fields: [
   {
-    universalIdentifier: POL_NAME_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: POL_NAME_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: POL_NAME_FIELD_UNIVERSAL_IDENTIFIER,
     position: 0,
     isVisible: true,
     size: 200,
   },
   {
-    universalIdentifier: POL_CREATED_AT_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: POL_CREATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'createdAt',
@@ -40,7 +40,7 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: POL_UPDATED_AT_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: POL_UPDATED_AT_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'updatedAt',
@@ -50,7 +50,7 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: POL_CREATED_BY_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: POL_CREATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'createdBy',
@@ -60,7 +60,7 @@ export default defineView({
     size: 200,
   },
   {
-    universalIdentifier: POL_UPDATED_BY_RECORD_PAGE_VIEW_FIELD,
+    universalIdentifier: POL_UPDATED_BY_RECORD_PAGE_VIEW_FIELD_UNIVERSAL_IDENTIFIER,
     fieldMetadataUniversalIdentifier: generateDefaultFieldUniversalIdentifier({
       objectUniversalIdentifier: POL_OBJECT_UNIVERSAL_IDENTIFIER,
       fieldName: 'updatedBy',
